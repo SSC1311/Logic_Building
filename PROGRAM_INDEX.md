@@ -96,3 +96,11 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 084 | [084_check_divisibility_v2.c](./03_Iteration_and_Numbers/084_check_divisibility_v2.c) | C | Check whether a number is divisible (version 2 of 5) |  |
 | 085 | [085_check_divisibility_v3.c](./03_Iteration_and_Numbers/085_check_divisibility_v3.c) | C | Check whether a number is divisible (version 3 of 5) |  |
 | 086 | [086_check_divisibility_v4.c](./03_Iteration_and_Numbers/086_check_divisibility_v4.c) | C | Check whether a number is divisible (version 4 of 5) |  |
+| 087 | [087_check_divisibility_v5.c](./03_Iteration_and_Numbers/087_check_divisibility_v5.c) | C | Check whether a number is divisible (version 5 of 5) |  |
+| 088 | [088_print_numbers_up_to_n.c](./03_Iteration_and_Numbers/088_print_numbers_up_to_n.c) | C | Print numbers up to N using a loop |  |
+| 089 | [089_display_numbers_function.c](./03_Iteration_and_Numbers/089_display_numbers_function.c) | C | Print numbers using a function |  |
+| 090 | [090_summation_with_input.c](./03_Iteration_and_Numbers/090_summation_with_input.c) | C | Sum of numbers with user input |  |
+| 091 | [091_factorial_int_v1.c](./03_Iteration_and_Numbers/091_factorial_int_v1.c) | C | Factorial using int (version 1 of 2) |  |
+| 092 | [092_factorial_int_v2.c](./03_Iteration_and_Numbers/092_factorial_int_v2.c) | C | Factorial using int (version 2 of 2) |  |
+| 093 | [093_factorial_long.c](./03_Iteration_and_Numbers/093_factorial_long.c) | C | Factorial using long |  |
+| 094 | [094_factorial_long_long.c](./03_Iteration_and_Numbers/094_factorial_long_long.c) | C | Factorial using long long |  |
