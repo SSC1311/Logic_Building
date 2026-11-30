@@ -104,3 +104,11 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 092 | [092_factorial_int_v2.c](./03_Iteration_and_Numbers/092_factorial_int_v2.c) | C | Factorial using int (version 2 of 2) |  |
 | 093 | [093_factorial_long.c](./03_Iteration_and_Numbers/093_factorial_long.c) | C | Factorial using long |  |
 | 094 | [094_factorial_long_long.c](./03_Iteration_and_Numbers/094_factorial_long_long.c) | C | Factorial using long long |  |
+| 095 | [095_data_type_sizes_v1.c](./03_Iteration_and_Numbers/095_data_type_sizes_v1.c) | C | Sizes of data types using sizeof (version 1 of 2) |  |
+| 096 | [096_data_type_sizes_v2.c](./03_Iteration_and_Numbers/096_data_type_sizes_v2.c) | C | Sizes of data types using sizeof (version 2 of 2) |  |
+| 097 | [097_factorial_long_long_refined_v1.c](./03_Iteration_and_Numbers/097_factorial_long_long_refined_v1.c) | C | Factorial using long long, refined (version 1 of 2) |  |
+| 098 | [098_factorial_long_long_refined_v2.c](./03_Iteration_and_Numbers/098_factorial_long_long_refined_v2.c) | C | Factorial using long long, refined (version 2 of 2) |  |
+| 099 | [099_display_factors_O_N_v1.c](./03_Iteration_and_Numbers/099_display_factors_O_N_v1.c) | C | Display factors, time complexity O(N) (version 1 of 2) |  |
+| 100 | [100_display_factors_O_N_v2.c](./03_Iteration_and_Numbers/100_display_factors_O_N_v2.c) | C | Display factors, time complexity O(N) (version 2 of 2) |  |
+| 101 | [101_display_factors_O_N_by_2_v1.c](./03_Iteration_and_Numbers/101_display_factors_O_N_by_2_v1.c) | C | Display factors, time complexity O(N/2) (version 1 of 2) |  |
+| 102 | [102_display_factors_O_N_by_2_v2.c](./03_Iteration_and_Numbers/102_display_factors_O_N_by_2_v2.c) | C | Display factors, time complexity O(N/2) (version 2 of 2) |  |
