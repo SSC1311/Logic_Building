@@ -112,3 +112,11 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 100 | [100_display_factors_O_N_v2.c](./03_Iteration_and_Numbers/100_display_factors_O_N_v2.c) | C | Display factors, time complexity O(N) (version 2 of 2) |  |
 | 101 | [101_display_factors_O_N_by_2_v1.c](./03_Iteration_and_Numbers/101_display_factors_O_N_by_2_v1.c) | C | Display factors, time complexity O(N/2) (version 1 of 2) |  |
 | 102 | [102_display_factors_O_N_by_2_v2.c](./03_Iteration_and_Numbers/102_display_factors_O_N_by_2_v2.c) | C | Display factors, time complexity O(N/2) (version 2 of 2) |  |
+| 103 | [103_sum_of_factors.c](./03_Iteration_and_Numbers/103_sum_of_factors.c) | C | Sum of factors |  |
+| 104 | [104_check_perfect_number_v1.c](./03_Iteration_and_Numbers/104_check_perfect_number_v1.c) | C | Check whether a number is perfect (version 1 of 3) |  |
+| 105 | [105_check_perfect_number_v2.c](./03_Iteration_and_Numbers/105_check_perfect_number_v2.c) | C | Check whether a number is perfect (version 2 of 3) |  |
+| 106 | [106_check_perfect_number_v3.c](./03_Iteration_and_Numbers/106_check_perfect_number_v3.c) | C | Check whether a number is perfect (version 3 of 3) |  |
+| 107 | [107_check_prime_number_v1.c](./03_Iteration_and_Numbers/107_check_prime_number_v1.c) | C | Check whether a number is prime, successive refinements (version 1 of 9) |  |
+| 108 | [108_check_prime_number_v2.c](./03_Iteration_and_Numbers/108_check_prime_number_v2.c) | C | Check whether a number is prime, successive refinements (version 2 of 9) |  |
+| 109 | [109_check_prime_number_v3.c](./03_Iteration_and_Numbers/109_check_prime_number_v3.c) | C | Check whether a number is prime, successive refinements (version 3 of 9) |  |
+| 110 | [110_check_prime_number_v4.c](./03_Iteration_and_Numbers/110_check_prime_number_v4.c) | C | Check whether a number is prime, successive refinements (version 4 of 9) |  |
