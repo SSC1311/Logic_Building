@@ -120,3 +120,8 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 108 | [108_check_prime_number_v2.c](./03_Iteration_and_Numbers/108_check_prime_number_v2.c) | C | Check whether a number is prime, successive refinements (version 2 of 9) |  |
 | 109 | [109_check_prime_number_v3.c](./03_Iteration_and_Numbers/109_check_prime_number_v3.c) | C | Check whether a number is prime, successive refinements (version 3 of 9) |  |
 | 110 | [110_check_prime_number_v4.c](./03_Iteration_and_Numbers/110_check_prime_number_v4.c) | C | Check whether a number is prime, successive refinements (version 4 of 9) |  |
+| 111 | [111_check_prime_number_v5.c](./03_Iteration_and_Numbers/111_check_prime_number_v5.c) | C | Check whether a number is prime, successive refinements (version 5 of 9) |  |
+| 112 | [112_check_prime_number_v6.c](./03_Iteration_and_Numbers/112_check_prime_number_v6.c) | C | Check whether a number is prime, successive refinements (version 6 of 9) |  |
+| 113 | [113_check_prime_number_v7.c](./03_Iteration_and_Numbers/113_check_prime_number_v7.c) | C | Check whether a number is prime, successive refinements (version 7 of 9) |  |
+| 114 | [114_check_prime_number_v8.c](./03_Iteration_and_Numbers/114_check_prime_number_v8.c) | C | Check whether a number is prime, successive refinements (version 8 of 9) |  |
+| 115 | [115_check_prime_number_v9.c](./03_Iteration_and_Numbers/115_check_prime_number_v9.c) | C | Check whether a number is prime, successive refinements (version 9 of 9) |  |
