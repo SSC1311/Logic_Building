@@ -125,3 +125,16 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 113 | [113_check_prime_number_v7.c](./03_Iteration_and_Numbers/113_check_prime_number_v7.c) | C | Check whether a number is prime, successive refinements (version 7 of 9) |  |
 | 114 | [114_check_prime_number_v8.c](./03_Iteration_and_Numbers/114_check_prime_number_v8.c) | C | Check whether a number is prime, successive refinements (version 8 of 9) |  |
 | 115 | [115_check_prime_number_v9.c](./03_Iteration_and_Numbers/115_check_prime_number_v9.c) | C | Check whether a number is prime, successive refinements (version 9 of 9) |  |
+
+## 04 Digits
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 116 | [116_digit_extraction_java_v1.java](./04_Digits/116_digit_extraction_java_v1.java) | Java | Extracting the digits of a number (Java) (version 1 of 4) |  |
+| 117 | [117_digit_extraction_java_v2.java](./04_Digits/117_digit_extraction_java_v2.java) | Java | Extracting the digits of a number (Java) (version 2 of 4) |  |
+| 118 | [118_digit_extraction_java_v3.java](./04_Digits/118_digit_extraction_java_v3.java) | Java | Extracting the digits of a number (Java) (version 3 of 4) |  |
+| 119 | [119_digit_extraction_java_v4.java](./04_Digits/119_digit_extraction_java_v4.java) | Java | Extracting the digits of a number (Java) (version 4 of 4) |  |
+| 120 | [120_display_digits_java_v1.java](./04_Digits/120_display_digits_java_v1.java) | Java | Displaying the digits of a number (Java) (version 1 of 6) |  |
+| 121 | [121_display_digits_java_v2.java](./04_Digits/121_display_digits_java_v2.java) | Java | Displaying the digits of a number (Java) (version 2 of 6) |  |
+| 122 | [122_display_digits_java_v3.java](./04_Digits/122_display_digits_java_v3.java) | Java | Displaying the digits of a number (Java) (version 3 of 6) |  |
+| 123 | [123_display_digits_java_v4.java](./04_Digits/123_display_digits_java_v4.java) | Java | Displaying the digits of a number (Java) (version 4 of 6) |  |
