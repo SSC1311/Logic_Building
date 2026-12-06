@@ -138,3 +138,9 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 121 | [121_display_digits_java_v2.java](./04_Digits/121_display_digits_java_v2.java) | Java | Displaying the digits of a number (Java) (version 2 of 6) |  |
 | 122 | [122_display_digits_java_v3.java](./04_Digits/122_display_digits_java_v3.java) | Java | Displaying the digits of a number (Java) (version 3 of 6) |  |
 | 123 | [123_display_digits_java_v4.java](./04_Digits/123_display_digits_java_v4.java) | Java | Displaying the digits of a number (Java) (version 4 of 6) |  |
+| 124 | [124_display_digits_java_v5.java](./04_Digits/124_display_digits_java_v5.java) | Java | Displaying the digits of a number (Java) (version 5 of 6) |  |
+| 125 | [125_display_digits_java_v6.java](./04_Digits/125_display_digits_java_v6.java) | Java | Displaying the digits of a number (Java) (version 6 of 6) |  |
+| 126 | [126_count_digits_java_v1.java](./04_Digits/126_count_digits_java_v1.java) | Java | Counting digits (Java) (version 1 of 2) |  |
+| 127 | [127_count_digits_java_v2.java](./04_Digits/127_count_digits_java_v2.java) | Java | Counting digits (Java) (version 2 of 2) |  |
+| 128 | [128_sum_of_digits_java_v1.java](./04_Digits/128_sum_of_digits_java_v1.java) | Java | Sum of digits (Java) (version 1 of 2) |  |
+| 129 | [129_sum_of_digits_java_v2.java](./04_Digits/129_sum_of_digits_java_v2.java) | Java | Sum of digits (Java) (version 2 of 2) |  |
