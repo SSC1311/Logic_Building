@@ -144,3 +144,16 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 127 | [127_count_digits_java_v2.java](./04_Digits/127_count_digits_java_v2.java) | Java | Counting digits (Java) (version 2 of 2) |  |
 | 128 | [128_sum_of_digits_java_v1.java](./04_Digits/128_sum_of_digits_java_v1.java) | Java | Sum of digits (Java) (version 1 of 2) |  |
 | 129 | [129_sum_of_digits_java_v2.java](./04_Digits/129_sum_of_digits_java_v2.java) | Java | Sum of digits (Java) (version 2 of 2) |  |
+
+## Extras/JavaScript Session
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 130 | [130_hello_world_js.js](./Extras/JavaScript_Session/130_hello_world_js.js) | JavaScript | First JavaScript program |  |
+| 131 | [131_variables_and_typeof_js_v1.js](./Extras/JavaScript_Session/131_variables_and_typeof_js_v1.js) | JavaScript | Variables and the typeof operator (version 1 of 3) |  |
+| 132 | [132_variables_and_typeof_js_v2.js](./Extras/JavaScript_Session/132_variables_and_typeof_js_v2.js) | JavaScript | Variables and the typeof operator (version 2 of 3) |  |
+| 133 | [133_variables_and_typeof_js_v3.js](./Extras/JavaScript_Session/133_variables_and_typeof_js_v3.js) | JavaScript | Variables and the typeof operator (version 3 of 3) |  |
+| 134 | [134_functions_js_v1.js](./Extras/JavaScript_Session/134_functions_js_v1.js) | JavaScript | Functions and parameters (version 1 of 3) |  |
+| 135 | [135_functions_js_v2.js](./Extras/JavaScript_Session/135_functions_js_v2.js) | JavaScript | Functions and parameters (version 2 of 3) |  |
+| 136 | [136_functions_js_v3.js](./Extras/JavaScript_Session/136_functions_js_v3.js) | JavaScript | Functions and parameters (version 3 of 3) |  |
+| 137 | [137_variable_declaration_keywords_js_v1.js](./Extras/JavaScript_Session/137_variable_declaration_keywords_js_v1.js) | JavaScript | let, var, const and undeclared variables (version 1 of 4) |  |
