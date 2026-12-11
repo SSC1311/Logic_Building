@@ -157,3 +157,11 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 135 | [135_functions_js_v2.js](./Extras/JavaScript_Session/135_functions_js_v2.js) | JavaScript | Functions and parameters (version 2 of 3) |  |
 | 136 | [136_functions_js_v3.js](./Extras/JavaScript_Session/136_functions_js_v3.js) | JavaScript | Functions and parameters (version 3 of 3) |  |
 | 137 | [137_variable_declaration_keywords_js_v1.js](./Extras/JavaScript_Session/137_variable_declaration_keywords_js_v1.js) | JavaScript | let, var, const and undeclared variables (version 1 of 4) |  |
+| 138 | [138_variable_declaration_keywords_js_v2.js](./Extras/JavaScript_Session/138_variable_declaration_keywords_js_v2.js) | JavaScript | let, var, const and undeclared variables (version 2 of 4) |  |
+| 139 | [139_variable_declaration_keywords_js_v3.js](./Extras/JavaScript_Session/139_variable_declaration_keywords_js_v3.js) | JavaScript | let, var, const and undeclared variables (version 3 of 4) |  |
+| 140 | [140_variable_declaration_keywords_js_v4.js](./Extras/JavaScript_Session/140_variable_declaration_keywords_js_v4.js) | JavaScript | let, var, const and undeclared variables (version 4 of 4) |  |
+| 141 | [141_variable_scope_error_demo_js.js](./Extras/JavaScript_Session/141_variable_scope_error_demo_js.js) | JavaScript | A variable used outside its scope | Deliberate error: variable used outside its scope |
+| 142 | [142_check_even_js_v1.js](./Extras/JavaScript_Session/142_check_even_js_v1.js) | JavaScript | Check even number, with and without a function (version 1 of 2) |  |
+| 143 | [143_check_even_js_v2.js](./Extras/JavaScript_Session/143_check_even_js_v2.js) | JavaScript | Check even number, with and without a function (version 2 of 2) |  |
+| 144 | [144_loops_js_v1.js](./Extras/JavaScript_Session/144_loops_js_v1.js) | JavaScript | Loops (version 1 of 4) |  |
+| 145 | [145_loops_js_v2.js](./Extras/JavaScript_Session/145_loops_js_v2.js) | JavaScript | Loops (version 2 of 4) |  |
