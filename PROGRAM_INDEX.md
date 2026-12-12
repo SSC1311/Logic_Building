@@ -165,3 +165,11 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 143 | [143_check_even_js_v2.js](./Extras/JavaScript_Session/143_check_even_js_v2.js) | JavaScript | Check even number, with and without a function (version 2 of 2) |  |
 | 144 | [144_loops_js_v1.js](./Extras/JavaScript_Session/144_loops_js_v1.js) | JavaScript | Loops (version 1 of 4) |  |
 | 145 | [145_loops_js_v2.js](./Extras/JavaScript_Session/145_loops_js_v2.js) | JavaScript | Loops (version 2 of 4) |  |
+| 146 | [146_loops_js_v3.js](./Extras/JavaScript_Session/146_loops_js_v3.js) | JavaScript | Loops (version 3 of 4) |  |
+| 147 | [147_loops_js_v4.js](./Extras/JavaScript_Session/147_loops_js_v4.js) | JavaScript | Loops (version 4 of 4) |  |
+| 148 | [148_factors_js_v1.js](./Extras/JavaScript_Session/148_factors_js_v1.js) | JavaScript | Factors of a number (version 1 of 2) |  |
+| 149 | [149_factors_js_v2.js](./Extras/JavaScript_Session/149_factors_js_v2.js) | JavaScript | Factors of a number (version 2 of 2) |  |
+| 150 | [150_arrays_js_v1.js](./Extras/JavaScript_Session/150_arrays_js_v1.js) | JavaScript | Arrays and iterating over them (version 1 of 4) |  |
+| 151 | [151_arrays_js_v2.js](./Extras/JavaScript_Session/151_arrays_js_v2.js) | JavaScript | Arrays and iterating over them (version 2 of 4) |  |
+| 152 | [152_arrays_js_v3.js](./Extras/JavaScript_Session/152_arrays_js_v3.js) | JavaScript | Arrays and iterating over them (version 3 of 4) |  |
+| 153 | [153_arrays_js_v4.js](./Extras/JavaScript_Session/153_arrays_js_v4.js) | JavaScript | Arrays and iterating over them (version 4 of 4) |  |
