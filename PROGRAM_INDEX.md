@@ -173,3 +173,10 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 151 | [151_arrays_js_v2.js](./Extras/JavaScript_Session/151_arrays_js_v2.js) | JavaScript | Arrays and iterating over them (version 2 of 4) |  |
 | 152 | [152_arrays_js_v3.js](./Extras/JavaScript_Session/152_arrays_js_v3.js) | JavaScript | Arrays and iterating over them (version 3 of 4) |  |
 | 153 | [153_arrays_js_v4.js](./Extras/JavaScript_Session/153_arrays_js_v4.js) | JavaScript | Arrays and iterating over them (version 4 of 4) |  |
+| 154 | [154_objects_js_v1.js](./Extras/JavaScript_Session/154_objects_js_v1.js) | JavaScript | Objects (version 1 of 2) |  |
+| 155 | [155_objects_js_v2.js](./Extras/JavaScript_Session/155_objects_js_v2.js) | JavaScript | Objects (version 2 of 2) |  |
+| 156 | [156_class_declaration_error_demo_js.js](./Extras/JavaScript_Session/156_class_declaration_error_demo_js.js) | JavaScript | An object declared the C++ way | Deliberate error: JavaScript does not allow C++-style object declarations |
+| 157 | [157_classes_js_v1.js](./Extras/JavaScript_Session/157_classes_js_v1.js) | JavaScript | Classes, constructors and methods (version 1 of 4) |  |
+| 158 | [158_classes_js_v2.js](./Extras/JavaScript_Session/158_classes_js_v2.js) | JavaScript | Classes, constructors and methods (version 2 of 4) |  |
+| 159 | [159_classes_js_v3.js](./Extras/JavaScript_Session/159_classes_js_v3.js) | JavaScript | Classes, constructors and methods (version 3 of 4) |  |
+| 160 | [160_classes_js_v4.js](./Extras/JavaScript_Session/160_classes_js_v4.js) | JavaScript | Classes, constructors and methods (version 4 of 4) |  |
