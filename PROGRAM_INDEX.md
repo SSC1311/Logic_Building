@@ -144,6 +144,14 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 127 | [127_count_digits_java_v2.java](./04_Digits/127_count_digits_java_v2.java) | Java | Counting digits (Java) (version 2 of 2) |  |
 | 128 | [128_sum_of_digits_java_v1.java](./04_Digits/128_sum_of_digits_java_v1.java) | Java | Sum of digits (Java) (version 1 of 2) |  |
 | 129 | [129_sum_of_digits_java_v2.java](./04_Digits/129_sum_of_digits_java_v2.java) | Java | Sum of digits (Java) (version 2 of 2) |  |
+| 161 | [161_display_digits_v1.c](./04_Digits/161_display_digits_v1.c) | C | Displaying the digits of a number (version 1 of 2) |  |
+| 162 | [162_display_digits_v2.c](./04_Digits/162_display_digits_v2.c) | C | Displaying the digits of a number (version 2 of 2) |  |
+| 163 | [163_display_even_digits.c](./04_Digits/163_display_even_digits.c) | C | Display only the even digits |  |
+| 164 | [164_display_odd_digits.c](./04_Digits/164_display_odd_digits.c) | C | Display only the odd digits |  |
+| 165 | [165_display_even_and_odd_digits.c](./04_Digits/165_display_even_and_odd_digits.c) | C | Display even and odd digits |  |
+| 166 | [166_sum_of_digits.c](./04_Digits/166_sum_of_digits.c) | C | Sum of digits |  |
+| 167 | [167_count_digits.c](./04_Digits/167_count_digits.c) | C | Count digits |  |
+| 168 | [168_average_of_digits_v1.c](./04_Digits/168_average_of_digits_v1.c) | C | Average of digits (version 1 of 4) |  |
 
 ## Extras/JavaScript Session
 
