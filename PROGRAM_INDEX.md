@@ -152,6 +152,15 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 166 | [166_sum_of_digits.c](./04_Digits/166_sum_of_digits.c) | C | Sum of digits |  |
 | 167 | [167_count_digits.c](./04_Digits/167_count_digits.c) | C | Count digits |  |
 | 168 | [168_average_of_digits_v1.c](./04_Digits/168_average_of_digits_v1.c) | C | Average of digits (version 1 of 4) |  |
+| 169 | [169_average_of_digits_v2.c](./04_Digits/169_average_of_digits_v2.c) | C | Average of digits (version 2 of 4) |  |
+| 170 | [170_average_of_digits_v3.c](./04_Digits/170_average_of_digits_v3.c) | C | Average of digits (version 3 of 4) |  |
+| 171 | [171_average_of_digits_v4.c](./04_Digits/171_average_of_digits_v4.c) | C | Average of digits (version 4 of 4) |  |
+| 172 | [172_digit_count_sum_average_v1.c](./04_Digits/172_digit_count_sum_average_v1.c) | C | Count, sum and average of digits together (version 1 of 3) |  |
+| 173 | [173_digit_count_sum_average_v2.c](./04_Digits/173_digit_count_sum_average_v2.c) | C | Count, sum and average of digits together (version 2 of 3) |  |
+| 174 | [174_digit_count_sum_average_v3.c](./04_Digits/174_digit_count_sum_average_v3.c) | C | Count, sum and average of digits together (version 3 of 3) |  |
+| 175 | [175_reverse_number.c](./04_Digits/175_reverse_number.c) | C | Reverse a number |  |
+| 176 | [176_check_palindrome_number_v1.c](./04_Digits/176_check_palindrome_number_v1.c) | C | Check whether a number is a palindrome (version 1 of 2) |  |
+| 177 | [177_check_palindrome_number_v2.c](./04_Digits/177_check_palindrome_number_v2.c) | C | Check whether a number is a palindrome (version 2 of 2) |  |
 
 ## Extras/JavaScript Session
 

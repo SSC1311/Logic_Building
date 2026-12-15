@@ -71,7 +71,7 @@ LB/
 | Area | Status |
 |---|---|
 | Basics, input and output, functions | ✅ Practised |
-| Iteration, numbers and digits | 🔄 In progress |
+| Iteration, numbers and digits | ✅ Practised |
 | Pattern printing | ⏳ Next |
 | Strings | ⏳ Next |
 | Generic programming with C++ templates | ⏳ Next |
