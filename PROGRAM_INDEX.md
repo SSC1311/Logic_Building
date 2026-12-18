@@ -162,6 +162,19 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 176 | [176_check_palindrome_number_v1.c](./04_Digits/176_check_palindrome_number_v1.c) | C | Check whether a number is a palindrome (version 1 of 2) |  |
 | 177 | [177_check_palindrome_number_v2.c](./04_Digits/177_check_palindrome_number_v2.c) | C | Check whether a number is a palindrome (version 2 of 2) |  |
 
+## 05 Pattern Printing
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 178 | [178_row_of_symbols_v1.c](./05_Pattern_Printing/178_row_of_symbols_v1.c) | C | Printing a row of symbols with a loop (version 1 of 5) |  |
+| 179 | [179_row_of_symbols_v2.c](./05_Pattern_Printing/179_row_of_symbols_v2.c) | C | Printing a row of symbols with a loop (version 2 of 5) |  |
+| 180 | [180_row_of_symbols_v3.c](./05_Pattern_Printing/180_row_of_symbols_v3.c) | C | Printing a row of symbols with a loop (version 3 of 5) |  |
+| 181 | [181_row_of_symbols_v4.c](./05_Pattern_Printing/181_row_of_symbols_v4.c) | C | Printing a row of symbols with a loop (version 4 of 5) |  |
+| 182 | [182_row_of_symbols_v5.c](./05_Pattern_Printing/182_row_of_symbols_v5.c) | C | Printing a row of symbols with a loop (version 5 of 5) |  |
+| 183 | [183_print_1_to_n_in_row_v1.c](./05_Pattern_Printing/183_print_1_to_n_in_row_v1.c) | C | Print 1 to N in a row (version 1 of 2) |  |
+| 184 | [184_print_1_to_n_in_row_v2.c](./05_Pattern_Printing/184_print_1_to_n_in_row_v2.c) | C | Print 1 to N in a row (version 2 of 2) |  |
+| 185 | [185_numbers_alternating_with_stars.c](./05_Pattern_Printing/185_numbers_alternating_with_stars.c) | C | Numbers alternating with stars in a row |  |
+
 ## Extras/JavaScript Session
 
 | # | File | Language | Idea | Note |
