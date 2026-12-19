@@ -174,6 +174,14 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 183 | [183_print_1_to_n_in_row_v1.c](./05_Pattern_Printing/183_print_1_to_n_in_row_v1.c) | C | Print 1 to N in a row (version 1 of 2) |  |
 | 184 | [184_print_1_to_n_in_row_v2.c](./05_Pattern_Printing/184_print_1_to_n_in_row_v2.c) | C | Print 1 to N in a row (version 2 of 2) |  |
 | 185 | [185_numbers_alternating_with_stars.c](./05_Pattern_Printing/185_numbers_alternating_with_stars.c) | C | Numbers alternating with stars in a row |  |
+| 186 | [186_number_series_in_row_v1.c](./05_Pattern_Printing/186_number_series_in_row_v1.c) | C | Number series in a row (version 1 of 4) |  |
+| 187 | [187_number_series_in_row_v2.c](./05_Pattern_Printing/187_number_series_in_row_v2.c) | C | Number series in a row (version 2 of 4) |  |
+| 188 | [188_number_series_in_row_v3.c](./05_Pattern_Printing/188_number_series_in_row_v3.c) | C | Number series in a row (version 3 of 4) |  |
+| 189 | [189_number_series_in_row_v4.c](./05_Pattern_Printing/189_number_series_in_row_v4.c) | C | Number series in a row (version 4 of 4) |  |
+| 190 | [190_series_from_minus_n_to_n_v1.c](./05_Pattern_Printing/190_series_from_minus_n_to_n_v1.c) | C | Series from -N to N (version 1 of 2) |  |
+| 191 | [191_series_from_minus_n_to_n_v2.c](./05_Pattern_Printing/191_series_from_minus_n_to_n_v2.c) | C | Series from -N to N (version 2 of 2) |  |
+| 192 | [192_number_series_refined.c](./05_Pattern_Printing/192_number_series_refined.c) | C | Number series, refined |  |
+| 193 | [193_print_uppercase_alphabets.c](./05_Pattern_Printing/193_print_uppercase_alphabets.c) | C | Print A to Z |  |
 
 ## Extras/JavaScript Session
 
