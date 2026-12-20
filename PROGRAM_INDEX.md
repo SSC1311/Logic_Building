@@ -182,6 +182,14 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 191 | [191_series_from_minus_n_to_n_v2.c](./05_Pattern_Printing/191_series_from_minus_n_to_n_v2.c) | C | Series from -N to N (version 2 of 2) |  |
 | 192 | [192_number_series_refined.c](./05_Pattern_Printing/192_number_series_refined.c) | C | Number series, refined |  |
 | 193 | [193_print_uppercase_alphabets.c](./05_Pattern_Printing/193_print_uppercase_alphabets.c) | C | Print A to Z |  |
+| 194 | [194_print_lowercase_alphabets.c](./05_Pattern_Printing/194_print_lowercase_alphabets.c) | C | Print a to z |  |
+| 195 | [195_ascii_value_and_character_v1.c](./05_Pattern_Printing/195_ascii_value_and_character_v1.c) | C | Print ASCII value with its character (version 1 of 2) |  |
+| 196 | [196_ascii_value_and_character_v2.c](./05_Pattern_Printing/196_ascii_value_and_character_v2.c) | C | Print ASCII value with its character (version 2 of 2) |  |
+| 197 | [197_ascii_octal_hex_character_v1.c](./05_Pattern_Printing/197_ascii_octal_hex_character_v1.c) | C | Print ASCII value in decimal, octal and hex with its character (version 1 of 3) |  |
+| 198 | [198_ascii_octal_hex_character_v2.c](./05_Pattern_Printing/198_ascii_octal_hex_character_v2.c) | C | Print ASCII value in decimal, octal and hex with its character (version 2 of 3) |  |
+| 199 | [199_ascii_octal_hex_character_v3.c](./05_Pattern_Printing/199_ascii_octal_hex_character_v3.c) | C | Print ASCII value in decimal, octal and hex with its character (version 3 of 3) |  |
+| 200 | [200_print_characters_a_to_z_v1.c](./05_Pattern_Printing/200_print_characters_a_to_z_v1.c) | C | Print characters in sequence (version 1 of 2) |  |
+| 201 | [201_print_characters_a_to_z_v2.c](./05_Pattern_Printing/201_print_characters_a_to_z_v2.c) | C | Print characters in sequence (version 2 of 2) |  |
 
 ## Extras/JavaScript Session
 
