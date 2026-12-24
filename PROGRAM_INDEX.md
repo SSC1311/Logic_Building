@@ -190,6 +190,14 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 199 | [199_ascii_octal_hex_character_v3.c](./05_Pattern_Printing/199_ascii_octal_hex_character_v3.c) | C | Print ASCII value in decimal, octal and hex with its character (version 3 of 3) |  |
 | 200 | [200_print_characters_a_to_z_v1.c](./05_Pattern_Printing/200_print_characters_a_to_z_v1.c) | C | Print characters in sequence (version 1 of 2) |  |
 | 201 | [201_print_characters_a_to_z_v2.c](./05_Pattern_Printing/201_print_characters_a_to_z_v2.c) | C | Print characters in sequence (version 2 of 2) |  |
+| 202 | [202_print_n_characters_from_A_v1.c](./05_Pattern_Printing/202_print_n_characters_from_A_v1.c) | C | Accept N and print N characters from A (version 1 of 2) |  |
+| 203 | [203_print_n_characters_from_A_v2.c](./05_Pattern_Printing/203_print_n_characters_from_A_v2.c) | C | Accept N and print N characters from A (version 2 of 2) |  |
+| 204 | [204_print_n_characters_from_a.c](./05_Pattern_Printing/204_print_n_characters_from_a.c) | C | Accept N and print N characters from a |  |
+| 205 | [205_print_n_characters_with_numbers.c](./05_Pattern_Printing/205_print_n_characters_with_numbers.c) | C | Print N characters along with their numbers |  |
+| 206 | [206_single_row_of_stars_v1.c](./05_Pattern_Printing/206_single_row_of_stars_v1.c) | C | A single row of stars (version 1 of 2) |  |
+| 207 | [207_single_row_of_stars_v2.c](./05_Pattern_Printing/207_single_row_of_stars_v2.c) | C | A single row of stars (version 2 of 2) |  |
+| 208 | [208_grid_of_stars_fixed_v1.c](./05_Pattern_Printing/208_grid_of_stars_fixed_v1.c) | C | A fixed grid of stars (version 1 of 2) |  |
+| 209 | [209_grid_of_stars_fixed_v2.c](./05_Pattern_Printing/209_grid_of_stars_fixed_v2.c) | C | A fixed grid of stars (version 2 of 2) |  |
 
 ## Extras/JavaScript Session
 
