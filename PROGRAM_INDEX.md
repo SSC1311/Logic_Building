@@ -238,6 +238,25 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 242 | [242_display_string_user_defined_function.c](./06_Strings/242_display_string_user_defined_function.c) | C | Print the entered string using a user-defined function |  |
 | 243 | [243_strlen_user_defined_v1.c](./06_Strings/243_strlen_user_defined_v1.c) | C | User-defined strlen (version 1 of 2) |  |
 | 244 | [244_strlen_user_defined_v2.c](./06_Strings/244_strlen_user_defined_v2.c) | C | User-defined strlen (version 2 of 2) |  |
+| 245 | [245_count_occurrences_of_a_v1.c](./06_Strings/245_count_occurrences_of_a_v1.c) | C | Count occurrences of the character a (version 1 of 3) |  |
+| 246 | [246_count_occurrences_of_a_v2.c](./06_Strings/246_count_occurrences_of_a_v2.c) | C | Count occurrences of the character a (version 2 of 3) |  |
+| 247 | [247_count_occurrences_of_a_v3.c](./06_Strings/247_count_occurrences_of_a_v3.c) | C | Count occurrences of the character a (version 3 of 3) |  |
+| 248 | [248_count_vowels_v1.c](./06_Strings/248_count_vowels_v1.c) | C | Count vowels (version 1 of 3) |  |
+| 249 | [249_count_vowels_v2.c](./06_Strings/249_count_vowels_v2.c) | C | Count vowels (version 2 of 3) |  |
+| 250 | [250_count_vowels_v3.c](./06_Strings/250_count_vowels_v3.c) | C | Count vowels (version 3 of 3) |  |
+| 251 | [251_count_whitespaces.c](./06_Strings/251_count_whitespaces.c) | C | Count whitespaces |  |
+| 252 | [252_count_small_letters_abcd_v1.c](./06_Strings/252_count_small_letters_abcd_v1.c) | C | Count the small letters a, b, c and d (version 1 of 4) |  |
+| 253 | [253_count_small_letters_abcd_v2.c](./06_Strings/253_count_small_letters_abcd_v2.c) | C | Count the small letters a, b, c and d (version 2 of 4) |  |
+| 254 | [254_count_small_letters_abcd_v3.c](./06_Strings/254_count_small_letters_abcd_v3.c) | C | Count the small letters a, b, c and d (version 3 of 4) |  |
+| 255 | [255_count_small_letters_abcd_v4.c](./06_Strings/255_count_small_letters_abcd_v4.c) | C | Count the small letters a, b, c and d (version 4 of 4) |  |
+| 256 | [256_count_small_letters_v1.c](./06_Strings/256_count_small_letters_v1.c) | C | Count small letters a to z (version 1 of 2) |  |
+| 257 | [257_count_small_letters_v2.c](./06_Strings/257_count_small_letters_v2.c) | C | Count small letters a to z (version 2 of 2) |  |
+| 258 | [258_count_capital_letters.c](./06_Strings/258_count_capital_letters.c) | C | Count capital letters A to Z |  |
+| 259 | [259_count_digits_in_string.c](./06_Strings/259_count_digits_in_string.c) | C | Count digits in a string |  |
+| 260 | [260_count_special_symbols.c](./06_Strings/260_count_special_symbols.c) | C | Count special symbols |  |
+| 261 | [261_frequency_of_character_classes_v1.c](./06_Strings/261_frequency_of_character_classes_v1.c) | C | Frequency of capital, small, digit and special characters (version 1 of 3) |  |
+| 262 | [262_frequency_of_character_classes_v2.c](./06_Strings/262_frequency_of_character_classes_v2.c) | C | Frequency of capital, small, digit and special characters (version 2 of 3) |  |
+| 263 | [263_frequency_of_character_classes_v3.c](./06_Strings/263_frequency_of_character_classes_v3.c) | C | Frequency of capital, small, digit and special characters (version 3 of 3) |  |
 
 ## Extras/JavaScript Session
 
