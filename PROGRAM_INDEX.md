@@ -214,6 +214,31 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 223 | [223_rows_columns_number_patterns_v11.c](./05_Pattern_Printing/223_rows_columns_number_patterns_v11.c) | C | Number and symbol patterns from rows and columns (version 11 of 12) |  |
 | 224 | [224_rows_columns_number_patterns_v12.c](./05_Pattern_Printing/224_rows_columns_number_patterns_v12.c) | C | Number and symbol patterns from rows and columns (version 12 of 12) |  |
 
+## 06 Strings
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 225 | [225_accept_and_display_string_v1.c](./06_Strings/225_accept_and_display_string_v1.c) | C | Accept a string and display it (version 1 of 5) |  |
+| 226 | [226_accept_and_display_string_v2.c](./06_Strings/226_accept_and_display_string_v2.c) | C | Accept a string and display it (version 2 of 5) |  |
+| 227 | [227_accept_and_display_string_v3.c](./06_Strings/227_accept_and_display_string_v3.c) | C | Accept a string and display it (version 3 of 5) |  |
+| 228 | [228_accept_and_display_string_v4.c](./06_Strings/228_accept_and_display_string_v4.c) | C | Accept a string and display it (version 4 of 5) |  |
+| 229 | [229_accept_and_display_string_v5.c](./06_Strings/229_accept_and_display_string_v5.c) | C | Accept a string and display it (version 5 of 5) |  |
+| 230 | [230_display_string_using_char_array.c](./06_Strings/230_display_string_using_char_array.c) | C | Display a string using a character array |  |
+| 231 | [231_string_input_and_display_v1.c](./06_Strings/231_string_input_and_display_v1.c) | C | Reading and displaying a string (version 1 of 2) |  |
+| 232 | [232_string_input_and_display_v2.c](./06_Strings/232_string_input_and_display_v2.c) | C | Reading and displaying a string (version 2 of 2) |  |
+| 233 | [233_string_input_scanf_variants_v1.c](./06_Strings/233_string_input_scanf_variants_v1.c) | C | String input variants with scanf, including the %[^\n] form (version 1 of 3) |  |
+| 234 | [234_string_input_scanf_variants_v2.c](./06_Strings/234_string_input_scanf_variants_v2.c) | C | String input variants with scanf, including the %[^\n] form (version 2 of 3) |  |
+| 235 | [235_string_input_scanf_variants_v3.c](./06_Strings/235_string_input_scanf_variants_v3.c) | C | String input variants with scanf, including the %[^\n] form (version 3 of 3) |  |
+| 236 | [236_print_string_characters_v1.c](./06_Strings/236_print_string_characters_v1.c) | C | Print a string character by character (version 1 of 2) |  |
+| 237 | [237_print_string_characters_v2.c](./06_Strings/237_print_string_characters_v2.c) | C | Print a string character by character (version 2 of 2) |  |
+| 238 | [238_string_length_using_loop.c](./06_Strings/238_string_length_using_loop.c) | C | Length of a string using a loop |  |
+| 239 | [239_display_string_function_v1.c](./06_Strings/239_display_string_function_v1.c) | C | Display a string using a function (version 1 of 3) |  |
+| 240 | [240_display_string_function_v2.c](./06_Strings/240_display_string_function_v2.c) | C | Display a string using a function (version 2 of 3) |  |
+| 241 | [241_display_string_function_v3.c](./06_Strings/241_display_string_function_v3.c) | C | Display a string using a function (version 3 of 3) |  |
+| 242 | [242_display_string_user_defined_function.c](./06_Strings/242_display_string_user_defined_function.c) | C | Print the entered string using a user-defined function |  |
+| 243 | [243_strlen_user_defined_v1.c](./06_Strings/243_strlen_user_defined_v1.c) | C | User-defined strlen (version 1 of 2) |  |
+| 244 | [244_strlen_user_defined_v2.c](./06_Strings/244_strlen_user_defined_v2.c) | C | User-defined strlen (version 2 of 2) |  |
+
 ## Extras/JavaScript Session
 
 | # | File | Language | Idea | Note |
