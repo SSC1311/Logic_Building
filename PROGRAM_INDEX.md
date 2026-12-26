@@ -198,6 +198,21 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 207 | [207_single_row_of_stars_v2.c](./05_Pattern_Printing/207_single_row_of_stars_v2.c) | C | A single row of stars (version 2 of 2) |  |
 | 208 | [208_grid_of_stars_fixed_v1.c](./05_Pattern_Printing/208_grid_of_stars_fixed_v1.c) | C | A fixed grid of stars (version 1 of 2) |  |
 | 209 | [209_grid_of_stars_fixed_v2.c](./05_Pattern_Printing/209_grid_of_stars_fixed_v2.c) | C | A fixed grid of stars (version 2 of 2) |  |
+| 210 | [210_grid_of_stars_rows_columns.c](./05_Pattern_Printing/210_grid_of_stars_rows_columns.c) | C | Grid of stars from rows and columns |  |
+| 211 | [211_grid_of_dollars_rows_columns.c](./05_Pattern_Printing/211_grid_of_dollars_rows_columns.c) | C | Grid of $ from rows and columns |  |
+| 212 | [212_grid_of_hashes_rows_columns.c](./05_Pattern_Printing/212_grid_of_hashes_rows_columns.c) | C | Grid of # from rows and columns |  |
+| 213 | [213_rows_columns_number_patterns_v1.c](./05_Pattern_Printing/213_rows_columns_number_patterns_v1.c) | C | Number and symbol patterns from rows and columns (version 1 of 12) |  |
+| 214 | [214_rows_columns_number_patterns_v2.c](./05_Pattern_Printing/214_rows_columns_number_patterns_v2.c) | C | Number and symbol patterns from rows and columns (version 2 of 12) |  |
+| 215 | [215_rows_columns_number_patterns_v3.c](./05_Pattern_Printing/215_rows_columns_number_patterns_v3.c) | C | Number and symbol patterns from rows and columns (version 3 of 12) |  |
+| 216 | [216_rows_columns_number_patterns_v4.c](./05_Pattern_Printing/216_rows_columns_number_patterns_v4.c) | C | Number and symbol patterns from rows and columns (version 4 of 12) |  |
+| 217 | [217_rows_columns_number_patterns_v5.c](./05_Pattern_Printing/217_rows_columns_number_patterns_v5.c) | C | Number and symbol patterns from rows and columns (version 5 of 12) |  |
+| 218 | [218_rows_columns_number_patterns_v6.c](./05_Pattern_Printing/218_rows_columns_number_patterns_v6.c) | C | Number and symbol patterns from rows and columns (version 6 of 12) |  |
+| 219 | [219_rows_columns_number_patterns_v7.c](./05_Pattern_Printing/219_rows_columns_number_patterns_v7.c) | C | Number and symbol patterns from rows and columns (version 7 of 12) |  |
+| 220 | [220_rows_columns_number_patterns_v8.c](./05_Pattern_Printing/220_rows_columns_number_patterns_v8.c) | C | Number and symbol patterns from rows and columns (version 8 of 12) |  |
+| 221 | [221_rows_columns_number_patterns_v9.c](./05_Pattern_Printing/221_rows_columns_number_patterns_v9.c) | C | Number and symbol patterns from rows and columns (version 9 of 12) |  |
+| 222 | [222_rows_columns_number_patterns_v10.c](./05_Pattern_Printing/222_rows_columns_number_patterns_v10.c) | C | Number and symbol patterns from rows and columns (version 10 of 12) |  |
+| 223 | [223_rows_columns_number_patterns_v11.c](./05_Pattern_Printing/223_rows_columns_number_patterns_v11.c) | C | Number and symbol patterns from rows and columns (version 11 of 12) |  |
+| 224 | [224_rows_columns_number_patterns_v12.c](./05_Pattern_Printing/224_rows_columns_number_patterns_v12.c) | C | Number and symbol patterns from rows and columns (version 12 of 12) |  |
 
 ## Extras/JavaScript Session
 
