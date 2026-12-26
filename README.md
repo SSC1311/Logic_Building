@@ -72,8 +72,8 @@ LB/
 |---|---|
 | Basics, input and output, functions | ✅ Practised |
 | Iteration, numbers and digits | ✅ Practised |
-| Pattern printing | ⏳ Next |
-| Strings | ⏳ Next |
+| Pattern printing | ✅ Practised |
+| Strings | ✅ Practised |
 | Generic programming with C++ templates | ⏳ Next |
 | Number systems and bitwise operators | ⏳ Next |
 | Arrays, matrices and dynamic memory | ⏳ Next |
