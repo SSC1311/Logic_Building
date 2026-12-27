@@ -258,6 +258,24 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 262 | [262_frequency_of_character_classes_v2.c](./06_Strings/262_frequency_of_character_classes_v2.c) | C | Frequency of capital, small, digit and special characters (version 2 of 3) |  |
 | 263 | [263_frequency_of_character_classes_v3.c](./06_Strings/263_frequency_of_character_classes_v3.c) | C | Frequency of capital, small, digit and special characters (version 3 of 3) |  |
 
+## 07 Generic Programming Cpp
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 264 | [264_hello_world_cpp.cpp](./07_Generic_Programming_Cpp/264_hello_world_cpp.cpp) | C++ | First C++ program |  |
+| 265 | [265_accept_two_numbers_cpp.cpp](./07_Generic_Programming_Cpp/265_accept_two_numbers_cpp.cpp) | C++ | Accepting two numbers in C++ |  |
+| 266 | [266_addition_cpp_v1.cpp](./07_Generic_Programming_Cpp/266_addition_cpp_v1.cpp) | C++ | Addition of two numbers in C++ (version 1 of 3) |  |
+| 267 | [267_addition_cpp_v2.cpp](./07_Generic_Programming_Cpp/267_addition_cpp_v2.cpp) | C++ | Addition of two numbers in C++ (version 2 of 3) |  |
+| 268 | [268_addition_cpp_v3.cpp](./07_Generic_Programming_Cpp/268_addition_cpp_v3.cpp) | C++ | Addition of two numbers in C++ (version 3 of 3) |  |
+| 269 | [269_first_generic_program.cpp](./07_Generic_Programming_Cpp/269_first_generic_program.cpp) | C++ | First generic program |  |
+| 270 | [270_function_overloading_addition.cpp](./07_Generic_Programming_Cpp/270_function_overloading_addition.cpp) | C++ | Addition overloaded for double, float and int |  |
+| 271 | [271_overloading_in_c_demo.c](./07_Generic_Programming_Cpp/271_overloading_in_c_demo.c) | C | The same overloads written in C | Does not compile in C: function overloading and the type T are not available |
+| 272 | [272_generic_addition_template_v1.cpp](./07_Generic_Programming_Cpp/272_generic_addition_template_v1.cpp) | C++ | Generic addition using a function template (version 1 of 5) |  |
+| 273 | [273_generic_addition_template_v2.cpp](./07_Generic_Programming_Cpp/273_generic_addition_template_v2.cpp) | C++ | Generic addition using a function template (version 2 of 5) |  |
+| 274 | [274_generic_addition_template_v3.cpp](./07_Generic_Programming_Cpp/274_generic_addition_template_v3.cpp) | C++ | Generic addition using a function template (version 3 of 5) |  |
+| 275 | [275_generic_addition_template_v4.cpp](./07_Generic_Programming_Cpp/275_generic_addition_template_v4.cpp) | C++ | Generic addition using a function template (version 4 of 5) |  |
+| 276 | [276_generic_addition_template_v5.cpp](./07_Generic_Programming_Cpp/276_generic_addition_template_v5.cpp) | C++ | Generic addition using a function template (version 5 of 5) |  |
+
 ## Extras/JavaScript Session
 
 | # | File | Language | Idea | Note |
