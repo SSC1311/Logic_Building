@@ -74,7 +74,7 @@ LB/
 | Iteration, numbers and digits | ✅ Practised |
 | Pattern printing | ✅ Practised |
 | Strings | ✅ Practised |
-| Generic programming with C++ templates | ⏳ Next |
+| Generic programming with C++ templates | ✅ Practised |
 | Number systems and bitwise operators | ⏳ Next |
 | Arrays, matrices and dynamic memory | ⏳ Next |
 | Recursion, searching and sorting | ⏳ Next |
