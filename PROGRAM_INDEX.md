@@ -288,6 +288,23 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 287 | [287_template_class_outside_definition_v1.cpp](./07_Generic_Programming_Cpp/287_template_class_outside_definition_v1.cpp) | C++ | Out-of-class member definitions of a template class (version 1 of 2) |  |
 | 288 | [288_template_class_outside_definition_v2.cpp](./07_Generic_Programming_Cpp/288_template_class_outside_definition_v2.cpp) | C++ | Out-of-class member definitions of a template class (version 2 of 2) |  |
 
+## 08 Bitwise and Number Systems
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 289 | [289_number_systems_decimal_octal_hex_v1.c](./08_Bitwise_and_Number_Systems/289_number_systems_decimal_octal_hex_v1.c) | C | A number printed in decimal, octal and hexadecimal (version 1 of 2) |  |
+| 290 | [290_number_systems_decimal_octal_hex_v2.c](./08_Bitwise_and_Number_Systems/290_number_systems_decimal_octal_hex_v2.c) | C | A number printed in decimal, octal and hexadecimal (version 2 of 2) |  |
+| 291 | [291_hex_literal_to_decimal.c](./08_Bitwise_and_Number_Systems/291_hex_literal_to_decimal.c) | C | Hexadecimal literal printed in decimal |  |
+| 292 | [292_bitwise_and.c](./08_Bitwise_and_Number_Systems/292_bitwise_and.c) | C | Bitwise AND |  |
+| 293 | [293_bitwise_or.c](./08_Bitwise_and_Number_Systems/293_bitwise_or.c) | C | Bitwise OR |  |
+| 294 | [294_bitwise_xor.c](./08_Bitwise_and_Number_Systems/294_bitwise_xor.c) | C | Bitwise XOR |  |
+| 295 | [295_left_shift.c](./08_Bitwise_and_Number_Systems/295_left_shift.c) | C | Left shift |  |
+| 296 | [296_right_shift.c](./08_Bitwise_and_Number_Systems/296_right_shift.c) | C | Right shift |  |
+| 297 | [297_bitwise_not_signed.c](./08_Bitwise_and_Number_Systems/297_bitwise_not_signed.c) | C | Bitwise NOT on a signed int |  |
+| 298 | [298_bitwise_not_unsigned.c](./08_Bitwise_and_Number_Systems/298_bitwise_not_unsigned.c) | C | Bitwise NOT on an unsigned int |  |
+| 299 | [299_bitwise_not_signed_with_result.c](./08_Bitwise_and_Number_Systems/299_bitwise_not_signed_with_result.c) | C | Bitwise NOT on a signed int, result noted |  |
+| 300 | [300_bitwise_or_hex_values.c](./08_Bitwise_and_Number_Systems/300_bitwise_or_hex_values.c) | C | Bitwise OR on hexadecimal values |  |
+
 ## Extras/JavaScript Session
 
 | # | File | Language | Idea | Note |
