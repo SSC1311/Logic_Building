@@ -275,6 +275,18 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 274 | [274_generic_addition_template_v3.cpp](./07_Generic_Programming_Cpp/274_generic_addition_template_v3.cpp) | C++ | Generic addition using a function template (version 3 of 5) |  |
 | 275 | [275_generic_addition_template_v4.cpp](./07_Generic_Programming_Cpp/275_generic_addition_template_v4.cpp) | C++ | Generic addition using a function template (version 4 of 5) |  |
 | 276 | [276_generic_addition_template_v5.cpp](./07_Generic_Programming_Cpp/276_generic_addition_template_v5.cpp) | C++ | Generic addition using a function template (version 5 of 5) |  |
+| 277 | [277_generic_addition_subtraction_template.cpp](./07_Generic_Programming_Cpp/277_generic_addition_subtraction_template.cpp) | C++ | Generic addition and subtraction |  |
+| 278 | [278_template_class_arithmetic_v1.cpp](./07_Generic_Programming_Cpp/278_template_class_arithmetic_v1.cpp) | C++ | Generic class with Addition and Subtraction (version 1 of 8) |  |
+| 279 | [279_template_class_arithmetic_v2.cpp](./07_Generic_Programming_Cpp/279_template_class_arithmetic_v2.cpp) | C++ | Generic class with Addition and Subtraction (version 2 of 8) |  |
+| 280 | [280_template_class_arithmetic_v3.cpp](./07_Generic_Programming_Cpp/280_template_class_arithmetic_v3.cpp) | C++ | Generic class with Addition and Subtraction (version 3 of 8) |  |
+| 281 | [281_template_class_arithmetic_v4.cpp](./07_Generic_Programming_Cpp/281_template_class_arithmetic_v4.cpp) | C++ | Generic class with Addition and Subtraction (version 4 of 8) |  |
+| 282 | [282_template_class_arithmetic_v5.cpp](./07_Generic_Programming_Cpp/282_template_class_arithmetic_v5.cpp) | C++ | Generic class with Addition and Subtraction (version 5 of 8) |  |
+| 283 | [283_template_class_arithmetic_v6.cpp](./07_Generic_Programming_Cpp/283_template_class_arithmetic_v6.cpp) | C++ | Generic class with Addition and Subtraction (version 6 of 8) | Deliberate error: marked ERROR in the code |
+| 284 | [284_template_class_arithmetic_v7.cpp](./07_Generic_Programming_Cpp/284_template_class_arithmetic_v7.cpp) | C++ | Generic class with Addition and Subtraction (version 7 of 8) |  |
+| 285 | [285_template_class_arithmetic_v8.cpp](./07_Generic_Programming_Cpp/285_template_class_arithmetic_v8.cpp) | C++ | Generic class with Addition and Subtraction (version 8 of 8) |  |
+| 286 | [286_template_class_outside_definition_error_demo.cpp](./07_Generic_Programming_Cpp/286_template_class_outside_definition_error_demo.cpp) | C++ | Out-of-class member definitions with the template parameter missing | Deliberate error: marked ERROR in the code |
+| 287 | [287_template_class_outside_definition_v1.cpp](./07_Generic_Programming_Cpp/287_template_class_outside_definition_v1.cpp) | C++ | Out-of-class member definitions of a template class (version 1 of 2) |  |
+| 288 | [288_template_class_outside_definition_v2.cpp](./07_Generic_Programming_Cpp/288_template_class_outside_definition_v2.cpp) | C++ | Out-of-class member definitions of a template class (version 2 of 2) |  |
 
 ## Extras/JavaScript Session
 
