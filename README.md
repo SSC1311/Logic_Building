@@ -75,7 +75,7 @@ LB/
 | Pattern printing | ✅ Practised |
 | Strings | ✅ Practised |
 | Generic programming with C++ templates | ✅ Practised |
-| Number systems and bitwise operators | ⏳ Next |
+| Number systems and bitwise operators | ✅ Practised |
 | Arrays, matrices and dynamic memory | ⏳ Next |
 | Recursion, searching and sorting | ⏳ Next |
 | Object-oriented design and the Java collections framework | ⏳ Next |
