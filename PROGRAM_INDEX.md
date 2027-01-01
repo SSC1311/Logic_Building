@@ -1,6 +1,6 @@
 # Program Index
 
-A map of the programs in this repository: sequence number, file, language and the idea behind each one.
+A map of the programs published in this repository so far: sequence number, file, language and the idea behind each one.
 Files keep the number they had in class, so the order of the programme stays visible.
 
 ## 01 Basics and Input Output
@@ -304,6 +304,21 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 298 | [298_bitwise_not_unsigned.c](./08_Bitwise_and_Number_Systems/298_bitwise_not_unsigned.c) | C | Bitwise NOT on an unsigned int |  |
 | 299 | [299_bitwise_not_signed_with_result.c](./08_Bitwise_and_Number_Systems/299_bitwise_not_signed_with_result.c) | C | Bitwise NOT on a signed int, result noted |  |
 | 300 | [300_bitwise_or_hex_values.c](./08_Bitwise_and_Number_Systems/300_bitwise_or_hex_values.c) | C | Bitwise OR on hexadecimal values |  |
+
+## 09 Arrays Basics
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 301 | [301_array_elements_access_v1.c](./09_Arrays_Basics/301_array_elements_access_v1.c) | C | Accessing array elements by index (version 1 of 2) |  |
+| 302 | [302_array_elements_access_v2.c](./09_Arrays_Basics/302_array_elements_access_v2.c) | C | Accessing array elements by index (version 2 of 2) |  |
+| 303 | [303_array_input_and_display_v1.c](./09_Arrays_Basics/303_array_input_and_display_v1.c) | C | Accepting and displaying array elements (version 1 of 2) |  |
+| 304 | [304_array_input_and_display_v2.c](./09_Arrays_Basics/304_array_input_and_display_v2.c) | C | Accepting and displaying array elements (version 2 of 2) |  |
+| 305 | [305_array_input_and_display_float.c](./09_Arrays_Basics/305_array_input_and_display_float.c) | C | Accepting and displaying float array elements |  |
+| 306 | [306_array_size_using_sizeof.c](./09_Arrays_Basics/306_array_size_using_sizeof.c) | C | Size of an array using sizeof |  |
+| 307 | [307_array_name_and_address_v1.c](./09_Arrays_Basics/307_array_name_and_address_v1.c) | C | Array name and the address of its elements (version 1 of 2) |  |
+| 308 | [308_array_name_and_address_v2.c](./09_Arrays_Basics/308_array_name_and_address_v2.c) | C | Array name and the address of its elements (version 2 of 2) |  |
+| 309 | [309_passing_array_to_function_v1.c](./09_Arrays_Basics/309_passing_array_to_function_v1.c) | C | Passing an array to a function (version 1 of 3) |  |
+| 310 | [310_passing_array_to_function_v2.c](./09_Arrays_Basics/310_passing_array_to_function_v2.c) | C | Passing an array to a function (version 2 of 3) |  |
 
 ## Extras/JavaScript Session
 
