@@ -319,6 +319,16 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 308 | [308_array_name_and_address_v2.c](./09_Arrays_Basics/308_array_name_and_address_v2.c) | C | Array name and the address of its elements (version 2 of 2) |  |
 | 309 | [309_passing_array_to_function_v1.c](./09_Arrays_Basics/309_passing_array_to_function_v1.c) | C | Passing an array to a function (version 1 of 3) |  |
 | 310 | [310_passing_array_to_function_v2.c](./09_Arrays_Basics/310_passing_array_to_function_v2.c) | C | Passing an array to a function (version 2 of 3) |  |
+| 311 | [311_passing_array_to_function_v3.c](./09_Arrays_Basics/311_passing_array_to_function_v3.c) | C | Passing an array to a function (version 3 of 3) |  |
+| 312 | [312_display_array_through_pointer_parameter_v1.c](./09_Arrays_Basics/312_display_array_through_pointer_parameter_v1.c) | C | Displaying array elements through a pointer parameter (version 1 of 4) |  |
+| 313 | [313_display_array_through_pointer_parameter_v2.c](./09_Arrays_Basics/313_display_array_through_pointer_parameter_v2.c) | C | Displaying array elements through a pointer parameter (version 2 of 4) |  |
+| 314 | [314_display_array_through_pointer_parameter_v3.c](./09_Arrays_Basics/314_display_array_through_pointer_parameter_v3.c) | C | Displaying array elements through a pointer parameter (version 3 of 4) |  |
+| 315 | [315_display_array_through_pointer_parameter_v4.c](./09_Arrays_Basics/315_display_array_through_pointer_parameter_v4.c) | C | Displaying array elements through a pointer parameter (version 4 of 4) |  |
+| 316 | [316_display_array_using_loop_v1.c](./09_Arrays_Basics/316_display_array_using_loop_v1.c) | C | Displaying an array in a function using a loop (version 1 of 4) |  |
+| 317 | [317_display_array_using_loop_v2.c](./09_Arrays_Basics/317_display_array_using_loop_v2.c) | C | Displaying an array in a function using a loop (version 2 of 4) |  |
+| 318 | [318_display_array_using_loop_v3.c](./09_Arrays_Basics/318_display_array_using_loop_v3.c) | C | Displaying an array in a function using a loop (version 3 of 4) |  |
+| 319 | [319_display_array_using_loop_v4.c](./09_Arrays_Basics/319_display_array_using_loop_v4.c) | C | Displaying an array in a function using a loop (version 4 of 4) |  |
+| 320 | [320_display_array_with_length.c](./09_Arrays_Basics/320_display_array_with_length.c) | C | Displaying an array using a length parameter |  |
 
 ## Extras/JavaScript Session
 
