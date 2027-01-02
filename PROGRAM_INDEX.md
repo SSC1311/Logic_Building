@@ -330,6 +330,18 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 319 | [319_display_array_using_loop_v4.c](./09_Arrays_Basics/319_display_array_using_loop_v4.c) | C | Displaying an array in a function using a loop (version 4 of 4) |  |
 | 320 | [320_display_array_with_length.c](./09_Arrays_Basics/320_display_array_with_length.c) | C | Displaying an array using a length parameter |  |
 
+## 10 Dynamic Memory Allocation
+
+| # | File | Language | Idea | Note |
+|---|---|---|---|---|
+| 321 | [321_malloc_array_allocation_c_v1.c](./10_Dynamic_Memory_Allocation/321_malloc_array_allocation_c_v1.c) | C | Allocating memory for an array with malloc (C) (version 1 of 2) |  |
+| 322 | [322_malloc_array_allocation_c_v2.c](./10_Dynamic_Memory_Allocation/322_malloc_array_allocation_c_v2.c) | C | Allocating memory for an array with malloc (C) (version 2 of 2) |  |
+| 323 | [323_dynamic_array_allocate_use_free_c_v1.c](./10_Dynamic_Memory_Allocation/323_dynamic_array_allocate_use_free_c_v1.c) | C | Dynamic array in C: allocate, use, release (version 1 of 4) |  |
+| 324 | [324_dynamic_array_allocate_use_free_c_v2.c](./10_Dynamic_Memory_Allocation/324_dynamic_array_allocate_use_free_c_v2.c) | C | Dynamic array in C: allocate, use, release (version 2 of 4) |  |
+| 325 | [325_dynamic_array_allocate_use_free_c_v3.c](./10_Dynamic_Memory_Allocation/325_dynamic_array_allocate_use_free_c_v3.c) | C | Dynamic array in C: allocate, use, release (version 3 of 4) |  |
+| 326 | [326_dynamic_array_allocate_use_free_c_v4.c](./10_Dynamic_Memory_Allocation/326_dynamic_array_allocate_use_free_c_v4.c) | C | Dynamic array in C: allocate, use, release (version 4 of 4) |  |
+| 327 | [327_dynamic_array_summation_c.c](./10_Dynamic_Memory_Allocation/327_dynamic_array_summation_c.c) | C | Dynamic array: summation (C) |  |
+
 ## Extras/JavaScript Session
 
 | # | File | Language | Idea | Note |
