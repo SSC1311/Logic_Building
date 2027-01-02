@@ -341,6 +341,13 @@ Files keep the number they had in class, so the order of the programme stays vis
 | 325 | [325_dynamic_array_allocate_use_free_c_v3.c](./10_Dynamic_Memory_Allocation/325_dynamic_array_allocate_use_free_c_v3.c) | C | Dynamic array in C: allocate, use, release (version 3 of 4) |  |
 | 326 | [326_dynamic_array_allocate_use_free_c_v4.c](./10_Dynamic_Memory_Allocation/326_dynamic_array_allocate_use_free_c_v4.c) | C | Dynamic array in C: allocate, use, release (version 4 of 4) |  |
 | 327 | [327_dynamic_array_summation_c.c](./10_Dynamic_Memory_Allocation/327_dynamic_array_summation_c.c) | C | Dynamic array: summation (C) |  |
+| 328 | [328_dynamic_array_summation_average_c_v1.c](./10_Dynamic_Memory_Allocation/328_dynamic_array_summation_average_c_v1.c) | C | Dynamic array: summation and average (C) (version 1 of 3) |  |
+| 329 | [329_dynamic_array_summation_average_c_v2.c](./10_Dynamic_Memory_Allocation/329_dynamic_array_summation_average_c_v2.c) | C | Dynamic array: summation and average (C) (version 2 of 3) |  |
+| 330 | [330_dynamic_array_summation_average_c_v3.c](./10_Dynamic_Memory_Allocation/330_dynamic_array_summation_average_c_v3.c) | C | Dynamic array: summation and average (C) (version 3 of 3) |  |
+| 331 | [331_array_input_and_display_cpp_v1.cpp](./10_Dynamic_Memory_Allocation/331_array_input_and_display_cpp_v1.cpp) | C++ | Arrays in C++: input and display (version 1 of 2) |  |
+| 332 | [332_array_input_and_display_cpp_v2.cpp](./10_Dynamic_Memory_Allocation/332_array_input_and_display_cpp_v2.cpp) | C++ | Arrays in C++: input and display (version 2 of 2) |  |
+| 333 | [333_dynamic_array_new_delete_cpp_v1.cpp](./10_Dynamic_Memory_Allocation/333_dynamic_array_new_delete_cpp_v1.cpp) | C++ | Dynamic array in C++ using new and delete (version 1 of 3) |  |
+| 334 | [334_dynamic_array_new_delete_cpp_v2.cpp](./10_Dynamic_Memory_Allocation/334_dynamic_array_new_delete_cpp_v2.cpp) | C++ | Dynamic array in C++ using new and delete (version 2 of 3) |  |
 
 ## Extras/JavaScript Session
 
